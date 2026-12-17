@@ -1,0 +1,5 @@
+det of 20 chosen lines -64
+SNF of Gram [1, 8, 8]
+C3 diag(1,1,-1,-1) |H|= 16 index in A: 4 q mod 1/2 on H: [0]
+C4 (x1,x0,x3,x2) |H|= 32 index in A: 2 q mod 1/2 on H: [0, 3/8]
+C5 (x0,-x1,x3,x2) |H|= 64 index in A: 1 q mod 1/2 on H: [0, 1/4, 3/8]

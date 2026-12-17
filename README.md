@@ -28,3 +28,19 @@ Build with `lake exe cache get && lake build`, then `lake env lean Axioms.lean`.
   `(h^{1,1}, h^{n-1,1})` (184,926 in dimension 20).
 
 Run `python3 code/dim20.py` from the `code/` folder (exact integer arithmetic, no dependencies).
+
+## Fermat quartic (`fermat/`)
+
+Exact computations (Python 3, SymPy) for the involutions of the Fermat quartic
+(Section 8 and Appendix C of the paper). Outputs are in `fermat/logs/`.
+
+| script | what it checks |
+|---|---|
+| `fermat/code/involutions.py` | the 1536 projective automorphisms, the 103 involutions, the six conjugacy classes, eigenspaces, fixed loci and the symplectic test |
+| `fermat/code/common.py` | the 48 lines and their intersection matrix |
+| `fermat/code/discriminant_subgroup.py` | a Z-basis of NS (determinant −64), the action of each symplectic class on NS, and the subgroup H of the discriminant group |
+| `fermat/code/quotient_curves.py` | the lattice spanned by curves on each quotient (discriminants −16, −64, −256·16²) |
+| `fermat/code/fibrations.py` | j-invariants and invariants of the elliptic fibrations on the quotients |
+| `fermat/code/horikawa_smooth.py` | smoothness of the branch curve in Horikawa's example |
+
+Run, for example, `python3 fermat/code/involutions.py`.

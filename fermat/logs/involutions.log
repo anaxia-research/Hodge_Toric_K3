@@ -1,0 +1,8 @@
+involutions 103
+classes 6 [24, 24, 24, 24, 4, 3]
+24 nonsymp 4 ['line in X', 'line in X'] ((1, 0, 3, 2), (0, 1, 0, 1))
+24 symp 8 ['line meeting X in 4 pts', 'line meeting X in 4 pts'] ((1, 0, 3, 2), (0, 0, 0, 0))
+24 symp 8 ['line meeting X in 4 pts', 'line meeting X in 4 pts'] ((0, 1, 3, 2), (0, 2, 0, 0))
+24 nonsymp -4 ['point off X', 'plane section: plane quartic curve'] ((0, 1, 3, 2), (0, 0, 0, 0))
+4 nonsymp -4 ['point off X', 'plane section: plane quartic curve'] ((0, 1, 2, 3), (0, 0, 0, 2))
+3 symp 8 ['line meeting X in 4 pts', 'line meeting X in 4 pts'] ((0, 1, 2, 3), (0, 0, 2, 2))
