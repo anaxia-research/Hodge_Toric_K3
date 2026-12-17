@@ -1,0 +1,12 @@
+   invariant lines 16
+C3 diag(1,1,-1,-1) rank 20 sym True pts per line [0, 2]
+   maxdiff 0 20
+   disc(Lambda_Y)= -16
+   invariant lines 8
+C4 (x1,x0,x3,x2) rank 20 sym True pts per line [0, 2]
+   maxdiff 0 20
+   disc(Lambda_Y)= -64
+   invariant lines 0
+C5 (x0,-x1,x3,x2) rank 20 sym True pts per line [0]
+   maxdiff 0 20
+   disc(Lambda_Y)= -65536
