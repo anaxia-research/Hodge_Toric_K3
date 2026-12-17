@@ -1,8 +1,8 @@
 # Hodge–Toric K3
 
 Lean 4 formalization (Mathlib) and exact computations for
-**Hodge–Toric K3 Geometry for Calabi–Yau Manifolds in Dimensions ≥ 20**
-by Deep Bhattacharjee, Sanjeevan Singha Roy and Pallab Nandi.
+**Cyclic-Iterated Calabi–Yau Manifolds from K3 Involutions**
+by Deep Bhattacharjee, Pallab Nandi and Sanjeevan Singha Roy.
 
 ## Lean (`HodgeToricK3/`)
 
@@ -13,6 +13,7 @@ by Deep Bhattacharjee, Sanjeevan Singha Roy and Pallab Nandi.
 | `Towers.lean` | The Hodge algebra of K3 towers (iterated Borcea–Voisin / Cynk–Hulek construction): the product is commutative, associative and unital; `Pp ± sQ` is multiplicative when `s² = uv`; closed formula for the Hodge polynomial of any tower; Euler numbers, including Cynk–Hulek's `(6ⁿ + 3(-2)ⁿ)/2` for every `n` and Borcea–Voisin's `12(r-10)`. |
 | `Dim20.lean` | Kernel-checked Hodge numbers of Calabi–Yau 20- and 21-folds built from K3 surfaces and elliptic curves (`h^{p,0}`, `h^{1,1}`, `h^{n-1,1}`, Euler numbers), the rigid 20-fold `S(20,2)^{10}`, and the failure of the factorwise mirror for three factors. |
 | `Ladder.lean` | The Fermat ladder `X_n ⊂ ℙ^{n+1}`: integrality of the Euler formula for every `n`, values for `n = 2,3,4,5,20`, the moduli count `C(2n+3,n+1) - (n+2)²`; corrected values (sextic `χ = 2610` so `χ/24 ∉ ℤ`, the Calabi–Yau fourfold Hodge relation, `ℙ⁷[2,2,2,2]` is a threefold with `χ = -128`); toric intersection numbers on `ℙ(1,1,1,3)`; Yau–Zaslow numbers; Fujiki constants. |
+| `Cyclic.lean` | Cyclic iteration of towers: the Kummer relation `h(S(18,4)) = h(E)²` in every commutative ring with `s² = uv`; the Betti values `(εA, εB, εC)` of the 63 base pairs, with `|εB| < εA`, `0 < εC < εA`, `15 ≤ εA ≤ 44` (extremes only at `(11,11)` and `(18,0)`) and `b = 24` for every K3 surface; the growth bound `2b < 4∏εA` for towers of any length; the total Betti numbers of elliptic towers, their recurrence and the two-step law `b(E^{2k}) = 6 b(E^{2k-1})`. |
 
 `Axioms.lean` prints the axioms of every theorem; all of them use only
 `propext`, `Classical.choice` and `Quot.sound`.
@@ -24,6 +25,7 @@ Build with `lake exe cache get && lake build`, then `lake env lean Axioms.lean`.
 * `nikulin.py` – enumeration of the 75 Nikulin triples.
 * `towers.py` – Hodge polynomials of K3 towers and of the Fermat ladder; checks against
   Borcea–Voisin, Cynk–Hulek and the Vafa–Witten orbifold.
+* `cyclic.py` – cyclic iteration: factorisation of the Hodge vectors of the 64 base pairs in `ℤ[x,y]` (rank 63, single relation `h(S(18,4)) = h(E)²`), Betti formula and growth bound on random towers, elliptic towers, Gaussian Hodge diagonal (needs SymPy).
 * `dim20.py` – tables in dimensions 20–24 and the number of distinct Hodge pairs
   `(h^{1,1}, h^{n-1,1})` (184,926 in dimension 20).
 
