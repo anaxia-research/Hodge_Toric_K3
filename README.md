@@ -1,0 +1,30 @@
+# Hodge–Toric K3
+
+Lean 4 formalization (Mathlib) and exact computations for
+**Hodge–Toric K3 Geometry for Calabi–Yau Manifolds in Dimensions ≥ 20**
+by Deep Bhattacharjee, Sanjeevan Singha Roy and Pallab Nandi.
+
+## Lean (`HodgeToricK3/`)
+
+| File | Content |
+|------|---------|
+| `Lattice.lean` | The K3 lattice `U³ ⊕ E₈(-1)²`: rank 22, symmetric, even, determinant `-1`; `E₈` positive definite (explicit `LDLᵀ` sum of squares); the hyperbolic plane has signature `(1,1)`. |
+| `Nikulin.lean` | Nikulin's existence conditions for 2-elementary lattices; exactly **75** triples `(r,a,δ)` of non-symplectic involutions on K3 surfaces (**64** pairs `(r,a)`); Borcea–Voisin mirror symmetry `(r,a) ↦ (20-r,a)`. |
+| `Towers.lean` | The Hodge algebra of K3 towers (iterated Borcea–Voisin / Cynk–Hulek construction): the product is commutative, associative and unital; `Pp ± sQ` is multiplicative when `s² = uv`; closed formula for the Hodge polynomial of any tower; Euler numbers, including Cynk–Hulek's `(6ⁿ + 3(-2)ⁿ)/2` for every `n` and Borcea–Voisin's `12(r-10)`. |
+| `Dim20.lean` | Kernel-checked Hodge numbers of Calabi–Yau 20- and 21-folds built from K3 surfaces and elliptic curves (`h^{p,0}`, `h^{1,1}`, `h^{n-1,1}`, Euler numbers), the rigid 20-fold `S(20,2)^{10}`, and the failure of the factorwise mirror for three factors. |
+| `Ladder.lean` | The Fermat ladder `X_n ⊂ ℙ^{n+1}`: integrality of the Euler formula for every `n`, values for `n = 2,3,4,5,20`, the moduli count `C(2n+3,n+1) - (n+2)²`; corrected values (sextic `χ = 2610` so `χ/24 ∉ ℤ`, the Calabi–Yau fourfold Hodge relation, `ℙ⁷[2,2,2,2]` is a threefold with `χ = -128`); toric intersection numbers on `ℙ(1,1,1,3)`; Yau–Zaslow numbers; Fujiki constants. |
+
+`Axioms.lean` prints the axioms of every theorem; all of them use only
+`propext`, `Classical.choice` and `Quot.sound`.
+
+Build with `lake exe cache get && lake build`, then `lake env lean Axioms.lean`.
+
+## Python (`code/`)
+
+* `nikulin.py` – enumeration of the 75 Nikulin triples.
+* `towers.py` – Hodge polynomials of K3 towers and of the Fermat ladder; checks against
+  Borcea–Voisin, Cynk–Hulek and the Vafa–Witten orbifold.
+* `dim20.py` – tables in dimensions 20–24 and the number of distinct Hodge pairs
+  `(h^{1,1}, h^{n-1,1})` (184,926 in dimension 20).
+
+Run `python3 code/dim20.py` from the `code/` folder (exact integer arithmetic, no dependencies).
